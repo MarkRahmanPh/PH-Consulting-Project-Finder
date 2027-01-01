@@ -1,8 +1,8 @@
 {
   "parser_version": 6,
-  "updated_pacific": "Dec 31, 2026 10:46 AM PST",
-  "last_run_iso": "2026-12-31T10:46:05.823978-08:00",
-  "official_sources_checked": 3,
+  "updated_pacific": "Dec 31, 2026 04:35 PM PST",
+  "last_run_iso": "2026-12-31T16:35:25.077028-08:00",
+  "official_sources_checked": 2,
   "official_sources_total": 3,
   "source_checks": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "source": "WA WEBS public bid calendar",
-      "ok": true,
-      "matches": 2
+      "ok": false,
+      "error": "TimeoutError"
     },
     {
       "source": "OR Port of Coos Bay solicitations",
@@ -84,8 +84,8 @@
     {
       "source": "Search-engine news discovery (unverified leads)",
       "ok": true,
-      "queries_ok": 50,
-      "queries_failed": 0,
+      "queries_ok": 49,
+      "queries_failed": 1,
       "matches": 0,
       "note": "RSS leads require issuing-agency verification, not confirmed open solicitations"
     }
@@ -127,10 +127,10 @@
     "checked_ever": 64,
     "accessible_ever": 53,
     "attempted_this_run": 40,
-    "accessible_this_run": 33,
-    "pages_fetched_this_run": 33,
+    "accessible_this_run": 36,
+    "pages_fetched_this_run": 36,
     "suspected_parser_gaps_this_run": 0,
-    "matches_this_run": 5,
+    "matches_this_run": 4,
     "directories_accessible": 4,
     "directories_total": 4,
     "note": "Agency directory targets are NOT all scanned every run. Only rotating batches are checked. Some cities require portal accounts; some directory sites do not expose websites to automated tools. Coverage and lead status are best-effort."
@@ -231,7 +231,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T10:46:12.943868-08:00",
+      "last_check_at": "2026-12-31T16:35:39.811333-08:00",
       "last_matches": 0
     },
     {
@@ -309,7 +309,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:46.714283-08:00",
+      "last_check_at": "2026-12-31T16:35:27.166105-08:00",
       "last_matches": 0
     },
     {
@@ -407,7 +407,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:47.153524-08:00",
+      "last_check_at": "2026-12-31T16:35:27.885625-08:00",
       "agency_notices_url": "https://www.desmoineswa.gov/171/Public-Hearings-Legal-Notices",
       "last_matches": 0
     },
@@ -422,7 +422,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:48.258902-08:00",
+      "last_check_at": "2026-12-31T16:35:28.671320-08:00",
       "last_matches": 0
     },
     {
@@ -634,7 +634,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:50.335906-08:00",
+      "last_check_at": "2026-12-31T16:35:30.558102-08:00",
       "last_matches": 0
     },
     {
@@ -686,7 +686,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:50.506519-08:00",
+      "last_check_at": "2026-12-31T16:35:30.773792-08:00",
       "last_matches": 0
     },
     {
@@ -856,7 +856,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:50.897184-08:00",
+      "last_check_at": "2026-12-31T16:35:31.238214-08:00",
       "last_matches": 0
     },
     {
@@ -956,7 +956,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:51.371317-08:00",
+      "last_check_at": "2026-12-31T16:35:31.766246-08:00",
       "last_matches": 0
     },
     {
@@ -984,7 +984,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:52.622262-08:00",
+      "last_check_at": "2026-12-31T16:35:32.863241-08:00",
       "last_matches": 0
     },
     {
@@ -1034,7 +1034,7 @@
       "last_check": "2026-12-31",
       "status": "Inaccessible / retry next rotation",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:52.944928-08:00",
+      "last_check_at": "2026-12-31T16:35:33.278270-08:00",
       "last_matches": 0
     },
     {
@@ -1074,7 +1074,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T10:46:11.963527-08:00",
+      "last_check_at": "2026-12-31T16:35:38.647752-08:00",
       "last_matches": 0
     },
     {
@@ -1088,7 +1088,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:53.562094-08:00",
+      "last_check_at": "2026-12-31T16:35:34.154388-08:00",
       "last_matches": 0
     },
     {
@@ -1102,7 +1102,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T10:46:06.694295-08:00",
+      "last_check_at": "2026-12-31T16:35:34.914393-08:00",
       "last_matches": 0
     },
     {
@@ -1306,7 +1306,7 @@
       "last_check": "2026-12-31",
       "status": "Inaccessible / retry next rotation",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:44.643519-08:00",
+      "last_check_at": "2026-12-31T16:35:25.243950-08:00",
       "last_matches": 0
     },
     {
@@ -1428,7 +1428,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 12,
-      "last_check_at": "2026-12-31T02:55:52.029103-08:00",
+      "last_check_at": "2026-12-31T16:35:32.448359-08:00",
       "last_matches": 0
     },
     {
@@ -1846,7 +1846,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:06.872016-08:00",
+      "last_check_at": "2026-12-31T16:35:35.090786-08:00",
       "last_matches": 1
     },
     {
@@ -1860,7 +1860,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:07.147376-08:00",
+      "last_check_at": "2026-12-31T16:35:35.528755-08:00",
       "last_matches": 0
     },
     {
@@ -1874,7 +1874,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:07.364450-08:00",
+      "last_check_at": "2026-12-31T16:35:35.728018-08:00",
       "last_matches": 0
     },
     {
@@ -1888,7 +1888,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:46.259082-08:00",
+      "last_check_at": "2026-12-31T16:35:26.732211-08:00",
       "last_matches": 0
     },
     {
@@ -1902,7 +1902,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:08.277308-08:00",
+      "last_check_at": "2026-12-31T16:35:36.769802-08:00",
       "last_matches": 0
     },
     {
@@ -1916,7 +1916,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:10.671683-08:00",
+      "last_check_at": "2026-12-31T16:35:38.113861-08:00",
       "last_matches": 0
     },
     {
@@ -1930,7 +1930,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:45.917483-08:00",
+      "last_check_at": "2026-12-31T16:35:26.302519-08:00",
       "last_matches": 0
     },
     {
@@ -1944,7 +1944,7 @@
       "last_check": "2026-12-31",
       "status": "Official website accessed — no public bids link found",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:45.188656-08:00",
+      "last_check_at": "2026-12-31T16:35:25.859228-08:00",
       "last_matches": 0
     },
     {
@@ -1958,7 +1958,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:46.163203-08:00",
+      "last_check_at": "2026-12-31T16:35:26.565924-08:00",
       "last_matches": 0
     },
     {
@@ -1972,7 +1972,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:46.458757-08:00",
+      "last_check_at": "2026-12-31T16:35:26.885394-08:00",
       "last_matches": 0
     },
     {
@@ -1986,7 +1986,7 @@
       "last_check": "2026-12-31",
       "status": "Inaccessible / retry next rotation",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:46.529070-08:00",
+      "last_check_at": "2026-12-31T16:35:26.963244-08:00",
       "last_matches": 0
     },
     {
@@ -2072,7 +2072,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 8,
-      "last_check_at": "2026-12-31T10:46:26.462383-08:00",
+      "last_check_at": "2026-12-31T16:35:45.142209-08:00",
       "last_matches": 0
     },
     {
@@ -2392,7 +2392,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 8,
-      "last_check_at": "2026-12-31T10:46:27.650890-08:00",
+      "last_check_at": "2026-12-31T16:35:52.524905-08:00",
       "last_matches": 0
     },
     {
@@ -2672,7 +2672,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 8,
-      "last_check_at": "2026-12-31T10:46:31.693401-08:00",
+      "last_check_at": "2026-12-31T16:35:52.683988-08:00",
       "last_matches": 0
     },
     {
@@ -2770,7 +2770,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 8,
-      "last_check_at": "2026-12-31T10:46:32.105453-08:00",
+      "last_check_at": "2026-12-31T16:35:53.086610-08:00",
       "last_matches": 0
     },
     {
@@ -3256,7 +3256,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 8,
-      "last_check_at": "2026-12-31T02:55:59.987565-08:00",
+      "last_check_at": "2026-12-31T16:35:42.078871-08:00",
       "last_matches": 0
     },
     {
@@ -3294,7 +3294,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:59.321660-08:00",
+      "last_check_at": "2026-12-31T16:35:41.315309-08:00",
       "last_matches": 3
     },
     {
@@ -3308,7 +3308,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:59.887142-08:00",
+      "last_check_at": "2026-12-31T16:35:41.991307-08:00",
       "last_matches": 0
     },
     {
@@ -3322,7 +3322,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:26.576640-08:00",
+      "last_check_at": "2026-12-31T16:35:45.605387-08:00",
       "last_matches": 0
     },
     {
@@ -3336,7 +3336,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:25.955986-08:00",
+      "last_check_at": "2026-12-31T16:35:44.101443-08:00",
       "last_matches": 0
     },
     {
@@ -3350,7 +3350,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:58.682515-08:00",
+      "last_check_at": "2026-12-31T16:35:40.646166-08:00",
       "last_matches": 0
     },
     {
@@ -3364,7 +3364,7 @@
       "last_check": "2026-12-31",
       "status": "Supplier portal — manual review",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:55:58.682576-08:00",
+      "last_check_at": "2026-12-31T16:35:40.646223-08:00",
       "last_matches": 0
     },
     {
@@ -3378,7 +3378,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T02:56:00.389609-08:00",
+      "last_check_at": "2026-12-31T16:35:43.958019-08:00",
       "last_matches": 0
     },
     {
@@ -3392,7 +3392,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:27.122654-08:00",
+      "last_check_at": "2026-12-31T16:35:47.355075-08:00",
       "last_matches": 0
     },
     {
@@ -3406,7 +3406,7 @@
       "last_check": "2026-12-31",
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "priority": 15,
-      "last_check_at": "2026-12-31T10:46:27.248753-08:00",
+      "last_check_at": "2026-12-31T16:35:48.003005-08:00",
       "last_matches": 0
     }
   ],
@@ -3444,6 +3444,225 @@
     }
   ],
   "agency_checks": [
+    {
+      "agency": "Woodinville",
+      "state": "WA",
+      "kind": "city",
+      "source": "",
+      "ok": false,
+      "page_accessed": false,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Inaccessible / retry next rotation",
+      "matches": 0,
+      "error": "HTTPError"
+    },
+    {
+      "agency": "King County Metro",
+      "state": "WA",
+      "kind": "transit",
+      "source": "https://kingcounty.gov/",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official website accessed — no public bids link found",
+      "matches": 0
+    },
+    {
+      "agency": "Community Transit",
+      "state": "WA",
+      "kind": "transit",
+      "source": "https://www.communitytransit.org/procurement",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Pierce Transit",
+      "state": "WA",
+      "kind": "transit",
+      "source": "https://piercetransit.org/procurement/",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Port of Vancouver USA",
+      "state": "WA",
+      "kind": "port",
+      "source": "https://www.portvanusa.com/business-opportunities/projects-contracts/",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Sound Transit",
+      "state": "WA",
+      "kind": "transit",
+      "source": "https://www.soundtransit.org/get-to-know-us/doing-business-with-us/procurement-contracts-agreements",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Spokane Transit",
+      "state": "WA",
+      "kind": "transit",
+      "source": "",
+      "ok": false,
+      "page_accessed": false,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Inaccessible / retry next rotation",
+      "matches": 0,
+      "error": "HTTPError"
+    },
+    {
+      "agency": "Burien",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.burienwa.gov/city_hall/working_with_us/bids_rfp_rfq",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Des Moines",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.desmoineswa.gov/Bids.aspx",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "DuPont",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.dupontwa.gov/556/Call-for-Bids",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Kent",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.kentwa.gov/pay-and-apply/bids-procurement-rfps",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Lakewood",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://cityoflakewood.us/category/rfp-rfq-bids/",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Olympia",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.olympiawa.gov/government/contracts___purchasing/rfps_rfqs.php",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Puyallup",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.puyallupwa.gov/bids.aspx",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Clark County",
+      "state": "WA",
+      "kind": "county",
+      "source": "https://clark.wa.gov/internal-services/request-proposal-1",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "Renton",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.rentonwa.gov/Projects-Development/Bids-Proposals-Qualifications-and-Other-Procurement-Solicitations",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
+    {
+      "agency": "SeaTac",
+      "state": "WA",
+      "kind": "city",
+      "source": "",
+      "ok": false,
+      "page_accessed": false,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Inaccessible / retry next rotation",
+      "matches": 0,
+      "error": "HTTPError"
+    },
+    {
+      "agency": "Shoreline",
+      "state": "WA",
+      "kind": "city",
+      "source": "https://www.shorelinewa.gov/business/bids-rfps",
+      "ok": true,
+      "page_accessed": true,
+      "parser_warning": false,
+      "attempted": true,
+      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "matches": 0
+    },
     {
       "agency": "Snohomish",
       "state": "WA",
@@ -3541,10 +3760,10 @@
       "matches": 0
     },
     {
-      "agency": "Bellingham",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://cob.org/services/business/purchasing/purchasing-bid-opening",
+      "agency": "Oregon Department of Transportation",
+      "state": "OR",
+      "kind": "state",
+      "source": "https://www.oregon.gov/odot/Business/Procurement/Pages/index.aspx",
       "ok": true,
       "page_accessed": true,
       "parser_warning": false,
@@ -3553,135 +3772,34 @@
       "matches": 0
     },
     {
-      "agency": "Federal Way",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://www.federalwaywa.gov/bids",
-      "ok": true,
-      "page_accessed": true,
+      "agency": "OregonBuys",
+      "state": "OR",
+      "kind": "state",
+      "source": "https://oregonbuys.gov/",
+      "ok": false,
+      "page_accessed": false,
       "parser_warning": false,
       "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
+      "status": "Supplier portal — manual review",
       "matches": 0
     },
     {
-      "agency": "Bothell",
-      "state": "WA",
-      "kind": "city",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "Everett",
-      "state": "WA",
-      "kind": "city",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "King County",
-      "state": "WA",
-      "kind": "county",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "Pasco",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://www.pasco-wa.gov/Bids.aspx",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Pierce County",
-      "state": "WA",
-      "kind": "county",
-      "source": "https://www.piercecountywa.gov/currentsolicitations",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Snohomish County",
-      "state": "WA",
-      "kind": "county",
-      "source": "https://snohomishcountywa.gov/3706/Purchasing-Portal",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Whatcom County",
-      "state": "WA",
-      "kind": "county",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "Issaquah",
-      "state": "WA",
-      "kind": "city",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "Lacey",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://cityoflacey.org/rfp-rfq/",
+      "agency": "Port of Coos Bay",
+      "state": "OR",
+      "kind": "port",
+      "source": "https://www.portofcoosbay.com/solicitations-public-notices",
       "ok": true,
       "page_accessed": true,
       "parser_warning": false,
       "attempted": true,
       "status": "Official procurement page accessed",
-      "matches": 4
+      "matches": 3
     },
     {
-      "agency": "Redmond",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://www.redmond.gov/bids.aspx",
+      "agency": "Port of Morrow",
+      "state": "OR",
+      "kind": "port",
+      "source": "https://www.portofmorrow.com/rfps",
       "ok": true,
       "page_accessed": true,
       "parser_warning": false,
@@ -3690,10 +3808,10 @@
       "matches": 0
     },
     {
-      "agency": "Seattle",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://www.seattle.gov/purchasing-and-contracting",
+      "agency": "Washington County",
+      "state": "OR",
+      "kind": "county",
+      "source": "https://www.washingtoncountyor.gov/procurement",
       "ok": true,
       "page_accessed": true,
       "parser_warning": false,
@@ -3702,58 +3820,10 @@
       "matches": 0
     },
     {
-      "agency": "Spokane",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://my.spokanecity.org/administrative/purchasing/",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Sumner",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://sumnerwa.gov/bids/",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Tacoma",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://tacoma.gov/government/departments/finance/procurement-and-payables-division/purchasing/contracting-opportunities/",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Vancouver",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://www.cityofvancouver.us/business/procurement-services/",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Wenatchee",
-      "state": "WA",
-      "kind": "city",
-      "source": "https://www.wenatcheewa.gov/services/bid-opportunities",
+      "agency": "Lane Transit District",
+      "state": "OR",
+      "kind": "transit",
+      "source": "https://www.ltd.org/about/doing-business/procurement/",
       "ok": true,
       "page_accessed": true,
       "parser_warning": false,
@@ -3856,80 +3926,6 @@
       "attempted": true,
       "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
       "matches": 0
-    },
-    {
-      "agency": "Bend",
-      "state": "OR",
-      "kind": "city",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "Clackamas County",
-      "state": "OR",
-      "kind": "county",
-      "source": "https://www.clackamas.us/procurement-process",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Eugene",
-      "state": "OR",
-      "kind": "city",
-      "source": "",
-      "ok": false,
-      "page_accessed": false,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Inaccessible / retry next rotation",
-      "matches": 0,
-      "error": "HTTPError"
-    },
-    {
-      "agency": "Hillsboro",
-      "state": "OR",
-      "kind": "city",
-      "source": "https://www.hillsboro-oregon.gov/our-city/departments/finance/procurement",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Multnomah County",
-      "state": "OR",
-      "kind": "county",
-      "source": "https://multco.us/info/bids-proposal-opportunities",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
-    },
-    {
-      "agency": "Portland",
-      "state": "OR",
-      "kind": "city",
-      "source": "https://www.portland.gov/business-opportunities",
-      "ok": true,
-      "page_accessed": true,
-      "parser_warning": false,
-      "attempted": true,
-      "status": "Official procurement page accessed — no PH consultant RFQs confirmed",
-      "matches": 0
     }
   ],
   "catalog_last_refresh": "2026-12-27",
@@ -3975,31 +3971,6 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
       "addenda_count": null,
-      "expired": false,
-      "is_tsp": false
-    },
-    {
-      "id": "official-f30b3c11ec94460626",
-      "state": "WA",
-      "category": "transit",
-      "agency": "WA WEBS (see notice for agency)",
-      "title": "Regional Transit Planning Subject Matter Expert Services",
-      "summary": "Regional Transit Planning Subject Matter Expert Services",
-      "priority": "REVIEW",
-      "url": "https://pr-webs-vendor.des.wa.gov/Search_BidDetails.aspx?ID=57855",
-      "source": "WA WEBS public calendar",
-      "source_kind": "official_listing",
-      "status": "Official listing found — deadline requires review",
-      "due_date": "2026-12-31",
-      "due_time": "",
-      "role": "Review prime/subconsultant fit",
-      "verified_on": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "addenda_count": null,
-      "first_seen": "2026-12-29",
-      "found": "2026-12-29",
-      "change_type": "NEWLY FOUND",
-      "change_on": "2026-12-29",
       "expired": false,
       "is_tsp": false
     },
@@ -4076,6 +4047,31 @@
       "found": "2026-12-10",
       "change_type": "",
       "change_on": "2026-12-10",
+      "expired": false,
+      "is_tsp": false
+    },
+    {
+      "id": "official-f30b3c11ec94460626",
+      "state": "WA",
+      "category": "transit",
+      "agency": "WA WEBS (see notice for agency)",
+      "title": "Regional Transit Planning Subject Matter Expert Services",
+      "summary": "Regional Transit Planning Subject Matter Expert Services",
+      "priority": "REVIEW",
+      "url": "https://pr-webs-vendor.des.wa.gov/Search_BidDetails.aspx?ID=57855",
+      "source": "WA WEBS public calendar",
+      "source_kind": "official_listing",
+      "status": "Deadline needs recheck on the issuing notice",
+      "due_date": null,
+      "due_time": "",
+      "role": "Review prime/subconsultant fit",
+      "verified_on": null,
+      "last_seen": "2026-12-31",
+      "addenda_count": null,
+      "first_seen": "2026-12-29",
+      "found": "2026-12-29",
+      "change_type": "NEWLY FOUND",
+      "change_on": "2026-12-29",
       "expired": false,
       "is_tsp": false
     },
